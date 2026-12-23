@@ -1,0 +1,17 @@
+{
+  "audit_master.csv": {
+    "rows": 810,
+    "cols": 11,
+    "sha256": "9e377ab80d337e731650d5ac0223e4222c802c0c589fa61de00602260c84c2c4"
+  },
+  "responses_master.csv": {
+    "rows": 8100,
+    "cols": 14,
+    "sha256": "a83cb679cee5c4f117f8f0f1fc2b0b665a2e46bbc97e4a942199f6aec6369377"
+  },
+  "twotier_master.csv": {
+    "rows": 2430,
+    "cols": 9,
+    "sha256": "e38e3c24ea49f94fd10405326ee835389dd604925d9c4cf4cdc0cc357f3a2030"
+  }
+}

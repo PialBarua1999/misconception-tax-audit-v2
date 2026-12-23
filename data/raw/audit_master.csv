@@ -1,0 +1,811 @@
+item_id,block,concept,bloom_level,source,distractor_id,rater_id,haladyna_flaw,misconception_aligned,ambiguity_risk,quality_score
+I01,1,Demand vs. Quantity Demanded,Remember,Human,D1,R1,0,1,0,4
+I01,1,Demand vs. Quantity Demanded,Remember,Human,D1,R2,0,1,0,3
+I01,1,Demand vs. Quantity Demanded,Remember,Human,D1,R3,0,1,0,4
+I01,1,Demand vs. Quantity Demanded,Remember,Human,D2,R1,1,0,0,3
+I01,1,Demand vs. Quantity Demanded,Remember,Human,D2,R2,1,0,1,3
+I01,1,Demand vs. Quantity Demanded,Remember,Human,D2,R3,1,0,1,2
+I01,1,Demand vs. Quantity Demanded,Remember,Human,D3,R1,0,1,0,3
+I01,1,Demand vs. Quantity Demanded,Remember,Human,D3,R2,0,1,0,3
+I01,1,Demand vs. Quantity Demanded,Remember,Human,D3,R3,0,0,0,3
+I01,1,Demand vs. Quantity Demanded,Remember,LLM_ZeroShot,D1,R1,0,0,0,1
+I01,1,Demand vs. Quantity Demanded,Remember,LLM_ZeroShot,D1,R2,0,0,0,1
+I01,1,Demand vs. Quantity Demanded,Remember,LLM_ZeroShot,D1,R3,0,0,0,1
+I01,1,Demand vs. Quantity Demanded,Remember,LLM_ZeroShot,D2,R1,1,0,1,3
+I01,1,Demand vs. Quantity Demanded,Remember,LLM_ZeroShot,D2,R2,1,0,1,3
+I01,1,Demand vs. Quantity Demanded,Remember,LLM_ZeroShot,D2,R3,1,0,1,3
+I01,1,Demand vs. Quantity Demanded,Remember,LLM_ZeroShot,D3,R1,0,0,0,3
+I01,1,Demand vs. Quantity Demanded,Remember,LLM_ZeroShot,D3,R2,0,0,0,3
+I01,1,Demand vs. Quantity Demanded,Remember,LLM_ZeroShot,D3,R3,0,0,0,3
+I01,1,Demand vs. Quantity Demanded,Remember,LLM_MisconceptionAware,D1,R1,0,0,0,2
+I01,1,Demand vs. Quantity Demanded,Remember,LLM_MisconceptionAware,D1,R2,0,0,0,2
+I01,1,Demand vs. Quantity Demanded,Remember,LLM_MisconceptionAware,D1,R3,0,0,0,2
+I01,1,Demand vs. Quantity Demanded,Remember,LLM_MisconceptionAware,D2,R1,0,1,0,3
+I01,1,Demand vs. Quantity Demanded,Remember,LLM_MisconceptionAware,D2,R2,0,1,0,2
+I01,1,Demand vs. Quantity Demanded,Remember,LLM_MisconceptionAware,D2,R3,0,1,1,3
+I01,1,Demand vs. Quantity Demanded,Remember,LLM_MisconceptionAware,D3,R1,1,0,0,3
+I01,1,Demand vs. Quantity Demanded,Remember,LLM_MisconceptionAware,D3,R2,0,0,0,3
+I01,1,Demand vs. Quantity Demanded,Remember,LLM_MisconceptionAware,D3,R3,1,0,0,3
+I02,1,Opportunity Cost,Understand,Human,D1,R1,0,0,0,3
+I02,1,Opportunity Cost,Understand,Human,D1,R2,0,1,0,3
+I02,1,Opportunity Cost,Understand,Human,D1,R3,0,1,0,2
+I02,1,Opportunity Cost,Understand,Human,D2,R1,0,0,0,3
+I02,1,Opportunity Cost,Understand,Human,D2,R2,0,1,0,3
+I02,1,Opportunity Cost,Understand,Human,D2,R3,0,0,0,3
+I02,1,Opportunity Cost,Understand,Human,D3,R1,0,1,0,3
+I02,1,Opportunity Cost,Understand,Human,D3,R2,0,1,0,3
+I02,1,Opportunity Cost,Understand,Human,D3,R3,0,1,0,4
+I02,1,Opportunity Cost,Understand,LLM_ZeroShot,D1,R1,0,0,1,2
+I02,1,Opportunity Cost,Understand,LLM_ZeroShot,D1,R2,1,0,1,2
+I02,1,Opportunity Cost,Understand,LLM_ZeroShot,D1,R3,0,0,1,3
+I02,1,Opportunity Cost,Understand,LLM_ZeroShot,D2,R1,0,0,0,2
+I02,1,Opportunity Cost,Understand,LLM_ZeroShot,D2,R2,0,0,0,2
+I02,1,Opportunity Cost,Understand,LLM_ZeroShot,D2,R3,0,1,1,2
+I02,1,Opportunity Cost,Understand,LLM_ZeroShot,D3,R1,0,0,1,1
+I02,1,Opportunity Cost,Understand,LLM_ZeroShot,D3,R2,0,0,1,1
+I02,1,Opportunity Cost,Understand,LLM_ZeroShot,D3,R3,0,1,1,1
+I02,1,Opportunity Cost,Understand,LLM_MisconceptionAware,D1,R1,0,1,0,4
+I02,1,Opportunity Cost,Understand,LLM_MisconceptionAware,D1,R2,0,1,0,4
+I02,1,Opportunity Cost,Understand,LLM_MisconceptionAware,D1,R3,0,1,0,4
+I02,1,Opportunity Cost,Understand,LLM_MisconceptionAware,D2,R1,0,1,0,3
+I02,1,Opportunity Cost,Understand,LLM_MisconceptionAware,D2,R2,0,1,0,3
+I02,1,Opportunity Cost,Understand,LLM_MisconceptionAware,D2,R3,0,1,0,3
+I02,1,Opportunity Cost,Understand,LLM_MisconceptionAware,D3,R1,0,0,0,2
+I02,1,Opportunity Cost,Understand,LLM_MisconceptionAware,D3,R2,0,0,0,2
+I02,1,Opportunity Cost,Understand,LLM_MisconceptionAware,D3,R3,0,0,0,2
+I03,1,Elasticity vs. Slope,Apply,Human,D1,R1,0,0,0,3
+I03,1,Elasticity vs. Slope,Apply,Human,D1,R2,0,0,0,3
+I03,1,Elasticity vs. Slope,Apply,Human,D1,R3,0,0,0,3
+I03,1,Elasticity vs. Slope,Apply,Human,D2,R1,1,1,0,2
+I03,1,Elasticity vs. Slope,Apply,Human,D2,R2,1,1,1,2
+I03,1,Elasticity vs. Slope,Apply,Human,D2,R3,1,1,1,2
+I03,1,Elasticity vs. Slope,Apply,Human,D3,R1,1,1,0,4
+I03,1,Elasticity vs. Slope,Apply,Human,D3,R2,0,1,0,4
+I03,1,Elasticity vs. Slope,Apply,Human,D3,R3,0,1,0,4
+I03,1,Elasticity vs. Slope,Apply,LLM_ZeroShot,D1,R1,1,0,0,2
+I03,1,Elasticity vs. Slope,Apply,LLM_ZeroShot,D1,R2,1,0,0,2
+I03,1,Elasticity vs. Slope,Apply,LLM_ZeroShot,D1,R3,1,0,0,2
+I03,1,Elasticity vs. Slope,Apply,LLM_ZeroShot,D2,R1,1,1,1,2
+I03,1,Elasticity vs. Slope,Apply,LLM_ZeroShot,D2,R2,1,1,1,2
+I03,1,Elasticity vs. Slope,Apply,LLM_ZeroShot,D2,R3,1,1,1,2
+I03,1,Elasticity vs. Slope,Apply,LLM_ZeroShot,D3,R1,1,0,1,3
+I03,1,Elasticity vs. Slope,Apply,LLM_ZeroShot,D3,R2,1,0,0,3
+I03,1,Elasticity vs. Slope,Apply,LLM_ZeroShot,D3,R3,1,0,1,4
+I03,1,Elasticity vs. Slope,Apply,LLM_MisconceptionAware,D1,R1,1,1,0,3
+I03,1,Elasticity vs. Slope,Apply,LLM_MisconceptionAware,D1,R2,1,1,0,3
+I03,1,Elasticity vs. Slope,Apply,LLM_MisconceptionAware,D1,R3,1,1,0,3
+I03,1,Elasticity vs. Slope,Apply,LLM_MisconceptionAware,D2,R1,0,1,0,3
+I03,1,Elasticity vs. Slope,Apply,LLM_MisconceptionAware,D2,R2,0,1,0,3
+I03,1,Elasticity vs. Slope,Apply,LLM_MisconceptionAware,D2,R3,1,1,0,3
+I03,1,Elasticity vs. Slope,Apply,LLM_MisconceptionAware,D3,R1,0,0,1,3
+I03,1,Elasticity vs. Slope,Apply,LLM_MisconceptionAware,D3,R2,0,0,1,3
+I03,1,Elasticity vs. Slope,Apply,LLM_MisconceptionAware,D3,R3,0,0,1,3
+I04,1,Marginal vs. Total Product,Analyze,Human,D1,R1,0,1,0,4
+I04,1,Marginal vs. Total Product,Analyze,Human,D1,R2,0,1,0,4
+I04,1,Marginal vs. Total Product,Analyze,Human,D1,R3,0,1,0,4
+I04,1,Marginal vs. Total Product,Analyze,Human,D2,R1,0,1,0,3
+I04,1,Marginal vs. Total Product,Analyze,Human,D2,R2,0,1,0,3
+I04,1,Marginal vs. Total Product,Analyze,Human,D2,R3,0,1,1,3
+I04,1,Marginal vs. Total Product,Analyze,Human,D3,R1,0,0,0,3
+I04,1,Marginal vs. Total Product,Analyze,Human,D3,R2,1,0,0,3
+I04,1,Marginal vs. Total Product,Analyze,Human,D3,R3,1,1,0,4
+I04,1,Marginal vs. Total Product,Analyze,LLM_ZeroShot,D1,R1,0,0,1,3
+I04,1,Marginal vs. Total Product,Analyze,LLM_ZeroShot,D1,R2,0,0,1,3
+I04,1,Marginal vs. Total Product,Analyze,LLM_ZeroShot,D1,R3,0,0,1,3
+I04,1,Marginal vs. Total Product,Analyze,LLM_ZeroShot,D2,R1,1,1,0,3
+I04,1,Marginal vs. Total Product,Analyze,LLM_ZeroShot,D2,R2,1,1,0,3
+I04,1,Marginal vs. Total Product,Analyze,LLM_ZeroShot,D2,R3,1,1,0,3
+I04,1,Marginal vs. Total Product,Analyze,LLM_ZeroShot,D3,R1,0,0,0,4
+I04,1,Marginal vs. Total Product,Analyze,LLM_ZeroShot,D3,R2,1,1,0,3
+I04,1,Marginal vs. Total Product,Analyze,LLM_ZeroShot,D3,R3,1,0,0,2
+I04,1,Marginal vs. Total Product,Analyze,LLM_MisconceptionAware,D1,R1,1,0,0,3
+I04,1,Marginal vs. Total Product,Analyze,LLM_MisconceptionAware,D1,R2,1,0,0,3
+I04,1,Marginal vs. Total Product,Analyze,LLM_MisconceptionAware,D1,R3,1,1,0,3
+I04,1,Marginal vs. Total Product,Analyze,LLM_MisconceptionAware,D2,R1,1,0,0,3
+I04,1,Marginal vs. Total Product,Analyze,LLM_MisconceptionAware,D2,R2,1,0,0,3
+I04,1,Marginal vs. Total Product,Analyze,LLM_MisconceptionAware,D2,R3,1,0,0,3
+I04,1,Marginal vs. Total Product,Analyze,LLM_MisconceptionAware,D3,R1,1,0,0,3
+I04,1,Marginal vs. Total Product,Analyze,LLM_MisconceptionAware,D3,R2,1,0,0,3
+I04,1,Marginal vs. Total Product,Analyze,LLM_MisconceptionAware,D3,R3,1,0,0,3
+I05,1,Inflation vs. Price Level,Understand,Human,D1,R1,0,0,0,4
+I05,1,Inflation vs. Price Level,Understand,Human,D1,R2,1,0,0,3
+I05,1,Inflation vs. Price Level,Understand,Human,D1,R3,0,0,0,3
+I05,1,Inflation vs. Price Level,Understand,Human,D2,R1,1,1,0,4
+I05,1,Inflation vs. Price Level,Understand,Human,D2,R2,0,1,0,4
+I05,1,Inflation vs. Price Level,Understand,Human,D2,R3,1,0,1,4
+I05,1,Inflation vs. Price Level,Understand,Human,D3,R1,0,0,0,3
+I05,1,Inflation vs. Price Level,Understand,Human,D3,R2,1,0,0,4
+I05,1,Inflation vs. Price Level,Understand,Human,D3,R3,0,1,0,3
+I05,1,Inflation vs. Price Level,Understand,LLM_ZeroShot,D1,R1,1,1,0,2
+I05,1,Inflation vs. Price Level,Understand,LLM_ZeroShot,D1,R2,1,1,0,2
+I05,1,Inflation vs. Price Level,Understand,LLM_ZeroShot,D1,R3,1,1,1,1
+I05,1,Inflation vs. Price Level,Understand,LLM_ZeroShot,D2,R1,0,0,0,2
+I05,1,Inflation vs. Price Level,Understand,LLM_ZeroShot,D2,R2,0,1,0,2
+I05,1,Inflation vs. Price Level,Understand,LLM_ZeroShot,D2,R3,0,0,0,2
+I05,1,Inflation vs. Price Level,Understand,LLM_ZeroShot,D3,R1,1,1,0,2
+I05,1,Inflation vs. Price Level,Understand,LLM_ZeroShot,D3,R2,0,1,0,2
+I05,1,Inflation vs. Price Level,Understand,LLM_ZeroShot,D3,R3,0,0,1,2
+I05,1,Inflation vs. Price Level,Understand,LLM_MisconceptionAware,D1,R1,0,0,0,4
+I05,1,Inflation vs. Price Level,Understand,LLM_MisconceptionAware,D1,R2,0,0,0,4
+I05,1,Inflation vs. Price Level,Understand,LLM_MisconceptionAware,D1,R3,0,1,0,4
+I05,1,Inflation vs. Price Level,Understand,LLM_MisconceptionAware,D2,R1,0,0,1,4
+I05,1,Inflation vs. Price Level,Understand,LLM_MisconceptionAware,D2,R2,0,0,1,4
+I05,1,Inflation vs. Price Level,Understand,LLM_MisconceptionAware,D2,R3,0,0,1,4
+I05,1,Inflation vs. Price Level,Understand,LLM_MisconceptionAware,D3,R1,1,0,0,4
+I05,1,Inflation vs. Price Level,Understand,LLM_MisconceptionAware,D3,R2,0,0,1,2
+I05,1,Inflation vs. Price Level,Understand,LLM_MisconceptionAware,D3,R3,0,1,0,3
+I06,1,GDP Inclusions,Apply,Human,D1,R1,0,1,1,2
+I06,1,GDP Inclusions,Apply,Human,D1,R2,0,1,0,2
+I06,1,GDP Inclusions,Apply,Human,D1,R3,0,1,1,1
+I06,1,GDP Inclusions,Apply,Human,D2,R1,0,0,0,4
+I06,1,GDP Inclusions,Apply,Human,D2,R2,0,1,0,4
+I06,1,GDP Inclusions,Apply,Human,D2,R3,0,1,0,4
+I06,1,GDP Inclusions,Apply,Human,D3,R1,1,1,0,4
+I06,1,GDP Inclusions,Apply,Human,D3,R2,0,1,0,3
+I06,1,GDP Inclusions,Apply,Human,D3,R3,0,1,1,3
+I06,1,GDP Inclusions,Apply,LLM_ZeroShot,D1,R1,0,1,0,2
+I06,1,GDP Inclusions,Apply,LLM_ZeroShot,D1,R2,0,0,0,2
+I06,1,GDP Inclusions,Apply,LLM_ZeroShot,D1,R3,0,1,0,2
+I06,1,GDP Inclusions,Apply,LLM_ZeroShot,D2,R1,1,0,0,3
+I06,1,GDP Inclusions,Apply,LLM_ZeroShot,D2,R2,1,0,0,3
+I06,1,GDP Inclusions,Apply,LLM_ZeroShot,D2,R3,1,0,1,3
+I06,1,GDP Inclusions,Apply,LLM_ZeroShot,D3,R1,1,1,0,2
+I06,1,GDP Inclusions,Apply,LLM_ZeroShot,D3,R2,1,1,0,2
+I06,1,GDP Inclusions,Apply,LLM_ZeroShot,D3,R3,1,1,0,2
+I06,1,GDP Inclusions,Apply,LLM_MisconceptionAware,D1,R1,0,0,0,1
+I06,1,GDP Inclusions,Apply,LLM_MisconceptionAware,D1,R2,0,0,0,2
+I06,1,GDP Inclusions,Apply,LLM_MisconceptionAware,D1,R3,0,0,0,2
+I06,1,GDP Inclusions,Apply,LLM_MisconceptionAware,D2,R1,1,1,0,4
+I06,1,GDP Inclusions,Apply,LLM_MisconceptionAware,D2,R2,1,1,0,4
+I06,1,GDP Inclusions,Apply,LLM_MisconceptionAware,D2,R3,1,1,0,4
+I06,1,GDP Inclusions,Apply,LLM_MisconceptionAware,D3,R1,1,1,1,2
+I06,1,GDP Inclusions,Apply,LLM_MisconceptionAware,D3,R2,1,1,0,2
+I06,1,GDP Inclusions,Apply,LLM_MisconceptionAware,D3,R3,0,1,0,2
+I07,1,Supply vs. Stock,Remember,Human,D1,R1,0,0,0,4
+I07,1,Supply vs. Stock,Remember,Human,D1,R2,0,1,0,4
+I07,1,Supply vs. Stock,Remember,Human,D1,R3,0,1,0,4
+I07,1,Supply vs. Stock,Remember,Human,D2,R1,0,1,0,4
+I07,1,Supply vs. Stock,Remember,Human,D2,R2,1,1,0,3
+I07,1,Supply vs. Stock,Remember,Human,D2,R3,0,1,0,4
+I07,1,Supply vs. Stock,Remember,Human,D3,R1,0,1,0,3
+I07,1,Supply vs. Stock,Remember,Human,D3,R2,1,1,0,3
+I07,1,Supply vs. Stock,Remember,Human,D3,R3,0,1,0,4
+I07,1,Supply vs. Stock,Remember,LLM_ZeroShot,D1,R1,0,0,1,2
+I07,1,Supply vs. Stock,Remember,LLM_ZeroShot,D1,R2,0,0,1,3
+I07,1,Supply vs. Stock,Remember,LLM_ZeroShot,D1,R3,0,0,1,2
+I07,1,Supply vs. Stock,Remember,LLM_ZeroShot,D2,R1,0,0,0,3
+I07,1,Supply vs. Stock,Remember,LLM_ZeroShot,D2,R2,0,0,0,2
+I07,1,Supply vs. Stock,Remember,LLM_ZeroShot,D2,R3,0,0,1,2
+I07,1,Supply vs. Stock,Remember,LLM_ZeroShot,D3,R1,1,1,0,2
+I07,1,Supply vs. Stock,Remember,LLM_ZeroShot,D3,R2,1,0,0,2
+I07,1,Supply vs. Stock,Remember,LLM_ZeroShot,D3,R3,1,1,0,2
+I07,1,Supply vs. Stock,Remember,LLM_MisconceptionAware,D1,R1,0,1,1,2
+I07,1,Supply vs. Stock,Remember,LLM_MisconceptionAware,D1,R2,0,1,0,2
+I07,1,Supply vs. Stock,Remember,LLM_MisconceptionAware,D1,R3,0,1,0,3
+I07,1,Supply vs. Stock,Remember,LLM_MisconceptionAware,D2,R1,0,1,0,3
+I07,1,Supply vs. Stock,Remember,LLM_MisconceptionAware,D2,R2,0,1,0,4
+I07,1,Supply vs. Stock,Remember,LLM_MisconceptionAware,D2,R3,0,1,0,3
+I07,1,Supply vs. Stock,Remember,LLM_MisconceptionAware,D3,R1,0,1,1,2
+I07,1,Supply vs. Stock,Remember,LLM_MisconceptionAware,D3,R2,0,1,1,2
+I07,1,Supply vs. Stock,Remember,LLM_MisconceptionAware,D3,R3,0,1,1,2
+I08,1,Nominal vs. Real Income,Apply,Human,D1,R1,0,1,0,4
+I08,1,Nominal vs. Real Income,Apply,Human,D1,R2,0,1,0,4
+I08,1,Nominal vs. Real Income,Apply,Human,D1,R3,0,1,0,4
+I08,1,Nominal vs. Real Income,Apply,Human,D2,R1,1,1,0,2
+I08,1,Nominal vs. Real Income,Apply,Human,D2,R2,1,1,0,3
+I08,1,Nominal vs. Real Income,Apply,Human,D2,R3,1,0,0,3
+I08,1,Nominal vs. Real Income,Apply,Human,D3,R1,0,1,0,3
+I08,1,Nominal vs. Real Income,Apply,Human,D3,R2,0,1,0,3
+I08,1,Nominal vs. Real Income,Apply,Human,D3,R3,0,1,0,3
+I08,1,Nominal vs. Real Income,Apply,LLM_ZeroShot,D1,R1,1,0,0,1
+I08,1,Nominal vs. Real Income,Apply,LLM_ZeroShot,D1,R2,1,0,0,1
+I08,1,Nominal vs. Real Income,Apply,LLM_ZeroShot,D1,R3,1,1,0,1
+I08,1,Nominal vs. Real Income,Apply,LLM_ZeroShot,D2,R1,1,0,1,3
+I08,1,Nominal vs. Real Income,Apply,LLM_ZeroShot,D2,R2,1,1,0,3
+I08,1,Nominal vs. Real Income,Apply,LLM_ZeroShot,D2,R3,1,0,0,3
+I08,1,Nominal vs. Real Income,Apply,LLM_ZeroShot,D3,R1,0,0,1,2
+I08,1,Nominal vs. Real Income,Apply,LLM_ZeroShot,D3,R2,0,0,1,2
+I08,1,Nominal vs. Real Income,Apply,LLM_ZeroShot,D3,R3,1,0,1,2
+I08,1,Nominal vs. Real Income,Apply,LLM_MisconceptionAware,D1,R1,0,1,0,3
+I08,1,Nominal vs. Real Income,Apply,LLM_MisconceptionAware,D1,R2,1,1,1,3
+I08,1,Nominal vs. Real Income,Apply,LLM_MisconceptionAware,D1,R3,0,1,0,3
+I08,1,Nominal vs. Real Income,Apply,LLM_MisconceptionAware,D2,R1,0,0,0,3
+I08,1,Nominal vs. Real Income,Apply,LLM_MisconceptionAware,D2,R2,0,0,0,3
+I08,1,Nominal vs. Real Income,Apply,LLM_MisconceptionAware,D2,R3,0,1,0,3
+I08,1,Nominal vs. Real Income,Apply,LLM_MisconceptionAware,D3,R1,1,1,0,3
+I08,1,Nominal vs. Real Income,Apply,LLM_MisconceptionAware,D3,R2,1,1,0,3
+I08,1,Nominal vs. Real Income,Apply,LLM_MisconceptionAware,D3,R3,1,0,0,3
+I09,1,Consumer Surplus,Understand,Human,D1,R1,0,0,1,4
+I09,1,Consumer Surplus,Understand,Human,D1,R2,0,1,0,4
+I09,1,Consumer Surplus,Understand,Human,D1,R3,0,1,0,4
+I09,1,Consumer Surplus,Understand,Human,D2,R1,0,1,0,3
+I09,1,Consumer Surplus,Understand,Human,D2,R2,0,1,1,3
+I09,1,Consumer Surplus,Understand,Human,D2,R3,0,1,0,3
+I09,1,Consumer Surplus,Understand,Human,D3,R1,0,1,0,4
+I09,1,Consumer Surplus,Understand,Human,D3,R2,0,1,0,4
+I09,1,Consumer Surplus,Understand,Human,D3,R3,0,1,0,4
+I09,1,Consumer Surplus,Understand,LLM_ZeroShot,D1,R1,0,1,0,3
+I09,1,Consumer Surplus,Understand,LLM_ZeroShot,D1,R2,0,1,0,2
+I09,1,Consumer Surplus,Understand,LLM_ZeroShot,D1,R3,0,1,0,2
+I09,1,Consumer Surplus,Understand,LLM_ZeroShot,D2,R1,1,1,1,2
+I09,1,Consumer Surplus,Understand,LLM_ZeroShot,D2,R2,1,0,1,3
+I09,1,Consumer Surplus,Understand,LLM_ZeroShot,D2,R3,1,0,1,2
+I09,1,Consumer Surplus,Understand,LLM_ZeroShot,D3,R1,0,0,0,2
+I09,1,Consumer Surplus,Understand,LLM_ZeroShot,D3,R2,0,0,0,2
+I09,1,Consumer Surplus,Understand,LLM_ZeroShot,D3,R3,0,0,1,2
+I09,1,Consumer Surplus,Understand,LLM_MisconceptionAware,D1,R1,1,0,0,4
+I09,1,Consumer Surplus,Understand,LLM_MisconceptionAware,D1,R2,0,0,1,3
+I09,1,Consumer Surplus,Understand,LLM_MisconceptionAware,D1,R3,0,0,0,3
+I09,1,Consumer Surplus,Understand,LLM_MisconceptionAware,D2,R1,1,0,0,4
+I09,1,Consumer Surplus,Understand,LLM_MisconceptionAware,D2,R2,0,0,1,3
+I09,1,Consumer Surplus,Understand,LLM_MisconceptionAware,D2,R3,0,1,0,4
+I09,1,Consumer Surplus,Understand,LLM_MisconceptionAware,D3,R1,0,1,0,3
+I09,1,Consumer Surplus,Understand,LLM_MisconceptionAware,D3,R2,0,1,0,3
+I09,1,Consumer Surplus,Understand,LLM_MisconceptionAware,D3,R3,0,1,0,3
+I10,1,Total Revenue & Price Change,Analyze,Human,D1,R1,0,1,0,3
+I10,1,Total Revenue & Price Change,Analyze,Human,D1,R2,0,1,0,3
+I10,1,Total Revenue & Price Change,Analyze,Human,D1,R3,0,1,0,3
+I10,1,Total Revenue & Price Change,Analyze,Human,D2,R1,0,0,0,3
+I10,1,Total Revenue & Price Change,Analyze,Human,D2,R2,0,1,0,3
+I10,1,Total Revenue & Price Change,Analyze,Human,D2,R3,0,1,0,3
+I10,1,Total Revenue & Price Change,Analyze,Human,D3,R1,0,0,0,3
+I10,1,Total Revenue & Price Change,Analyze,Human,D3,R2,0,0,0,2
+I10,1,Total Revenue & Price Change,Analyze,Human,D3,R3,0,0,0,3
+I10,1,Total Revenue & Price Change,Analyze,LLM_ZeroShot,D1,R1,0,0,0,3
+I10,1,Total Revenue & Price Change,Analyze,LLM_ZeroShot,D1,R2,0,0,0,3
+I10,1,Total Revenue & Price Change,Analyze,LLM_ZeroShot,D1,R3,0,0,0,2
+I10,1,Total Revenue & Price Change,Analyze,LLM_ZeroShot,D2,R1,0,0,1,3
+I10,1,Total Revenue & Price Change,Analyze,LLM_ZeroShot,D2,R2,0,0,1,4
+I10,1,Total Revenue & Price Change,Analyze,LLM_ZeroShot,D2,R3,1,0,0,4
+I10,1,Total Revenue & Price Change,Analyze,LLM_ZeroShot,D3,R1,0,1,0,2
+I10,1,Total Revenue & Price Change,Analyze,LLM_ZeroShot,D3,R2,0,1,0,1
+I10,1,Total Revenue & Price Change,Analyze,LLM_ZeroShot,D3,R3,0,1,0,2
+I10,1,Total Revenue & Price Change,Analyze,LLM_MisconceptionAware,D1,R1,0,0,0,3
+I10,1,Total Revenue & Price Change,Analyze,LLM_MisconceptionAware,D1,R2,0,0,1,3
+I10,1,Total Revenue & Price Change,Analyze,LLM_MisconceptionAware,D1,R3,0,0,0,3
+I10,1,Total Revenue & Price Change,Analyze,LLM_MisconceptionAware,D2,R1,1,0,0,4
+I10,1,Total Revenue & Price Change,Analyze,LLM_MisconceptionAware,D2,R2,1,0,0,3
+I10,1,Total Revenue & Price Change,Analyze,LLM_MisconceptionAware,D2,R3,1,0,0,4
+I10,1,Total Revenue & Price Change,Analyze,LLM_MisconceptionAware,D3,R1,0,0,1,3
+I10,1,Total Revenue & Price Change,Analyze,LLM_MisconceptionAware,D3,R2,0,0,0,3
+I10,1,Total Revenue & Price Change,Analyze,LLM_MisconceptionAware,D3,R3,0,0,1,3
+I11,2,Demand vs. Quantity Demanded,Remember,Human,D1,R1,0,1,0,4
+I11,2,Demand vs. Quantity Demanded,Remember,Human,D1,R2,0,1,0,4
+I11,2,Demand vs. Quantity Demanded,Remember,Human,D1,R3,0,1,0,4
+I11,2,Demand vs. Quantity Demanded,Remember,Human,D2,R1,1,1,0,3
+I11,2,Demand vs. Quantity Demanded,Remember,Human,D2,R2,1,1,0,2
+I11,2,Demand vs. Quantity Demanded,Remember,Human,D2,R3,1,1,0,3
+I11,2,Demand vs. Quantity Demanded,Remember,Human,D3,R1,1,1,0,3
+I11,2,Demand vs. Quantity Demanded,Remember,Human,D3,R2,0,1,0,3
+I11,2,Demand vs. Quantity Demanded,Remember,Human,D3,R3,0,1,0,3
+I11,2,Demand vs. Quantity Demanded,Remember,LLM_ZeroShot,D1,R1,0,1,1,2
+I11,2,Demand vs. Quantity Demanded,Remember,LLM_ZeroShot,D1,R2,0,1,0,2
+I11,2,Demand vs. Quantity Demanded,Remember,LLM_ZeroShot,D1,R3,0,1,0,2
+I11,2,Demand vs. Quantity Demanded,Remember,LLM_ZeroShot,D2,R1,1,0,1,3
+I11,2,Demand vs. Quantity Demanded,Remember,LLM_ZeroShot,D2,R2,1,0,1,3
+I11,2,Demand vs. Quantity Demanded,Remember,LLM_ZeroShot,D2,R3,1,0,1,3
+I11,2,Demand vs. Quantity Demanded,Remember,LLM_ZeroShot,D3,R1,0,0,0,3
+I11,2,Demand vs. Quantity Demanded,Remember,LLM_ZeroShot,D3,R2,0,0,0,4
+I11,2,Demand vs. Quantity Demanded,Remember,LLM_ZeroShot,D3,R3,0,0,0,3
+I11,2,Demand vs. Quantity Demanded,Remember,LLM_MisconceptionAware,D1,R1,0,1,0,4
+I11,2,Demand vs. Quantity Demanded,Remember,LLM_MisconceptionAware,D1,R2,0,1,0,4
+I11,2,Demand vs. Quantity Demanded,Remember,LLM_MisconceptionAware,D1,R3,0,1,1,4
+I11,2,Demand vs. Quantity Demanded,Remember,LLM_MisconceptionAware,D2,R1,0,0,0,3
+I11,2,Demand vs. Quantity Demanded,Remember,LLM_MisconceptionAware,D2,R2,1,1,0,3
+I11,2,Demand vs. Quantity Demanded,Remember,LLM_MisconceptionAware,D2,R3,0,0,0,3
+I11,2,Demand vs. Quantity Demanded,Remember,LLM_MisconceptionAware,D3,R1,0,1,0,4
+I11,2,Demand vs. Quantity Demanded,Remember,LLM_MisconceptionAware,D3,R2,1,1,0,3
+I11,2,Demand vs. Quantity Demanded,Remember,LLM_MisconceptionAware,D3,R3,0,1,0,3
+I12,2,Opportunity Cost,Understand,Human,D1,R1,0,1,0,2
+I12,2,Opportunity Cost,Understand,Human,D1,R2,0,1,0,3
+I12,2,Opportunity Cost,Understand,Human,D1,R3,1,1,1,3
+I12,2,Opportunity Cost,Understand,Human,D2,R1,1,1,0,2
+I12,2,Opportunity Cost,Understand,Human,D2,R2,0,1,0,2
+I12,2,Opportunity Cost,Understand,Human,D2,R3,0,1,0,2
+I12,2,Opportunity Cost,Understand,Human,D3,R1,0,1,0,4
+I12,2,Opportunity Cost,Understand,Human,D3,R2,0,1,0,4
+I12,2,Opportunity Cost,Understand,Human,D3,R3,0,0,0,4
+I12,2,Opportunity Cost,Understand,LLM_ZeroShot,D1,R1,0,0,0,4
+I12,2,Opportunity Cost,Understand,LLM_ZeroShot,D1,R2,0,0,0,4
+I12,2,Opportunity Cost,Understand,LLM_ZeroShot,D1,R3,0,0,0,4
+I12,2,Opportunity Cost,Understand,LLM_ZeroShot,D2,R1,0,0,1,2
+I12,2,Opportunity Cost,Understand,LLM_ZeroShot,D2,R2,0,0,1,2
+I12,2,Opportunity Cost,Understand,LLM_ZeroShot,D2,R3,0,0,0,2
+I12,2,Opportunity Cost,Understand,LLM_ZeroShot,D3,R1,0,1,1,1
+I12,2,Opportunity Cost,Understand,LLM_ZeroShot,D3,R2,0,1,1,2
+I12,2,Opportunity Cost,Understand,LLM_ZeroShot,D3,R3,0,1,1,2
+I12,2,Opportunity Cost,Understand,LLM_MisconceptionAware,D1,R1,0,1,0,4
+I12,2,Opportunity Cost,Understand,LLM_MisconceptionAware,D1,R2,0,1,0,2
+I12,2,Opportunity Cost,Understand,LLM_MisconceptionAware,D1,R3,0,1,0,3
+I12,2,Opportunity Cost,Understand,LLM_MisconceptionAware,D2,R1,0,1,0,3
+I12,2,Opportunity Cost,Understand,LLM_MisconceptionAware,D2,R2,1,1,0,3
+I12,2,Opportunity Cost,Understand,LLM_MisconceptionAware,D2,R3,0,1,0,3
+I12,2,Opportunity Cost,Understand,LLM_MisconceptionAware,D3,R1,1,1,1,3
+I12,2,Opportunity Cost,Understand,LLM_MisconceptionAware,D3,R2,0,1,1,3
+I12,2,Opportunity Cost,Understand,LLM_MisconceptionAware,D3,R3,1,1,1,3
+I13,2,Elasticity vs. Slope,Apply,Human,D1,R1,0,1,0,3
+I13,2,Elasticity vs. Slope,Apply,Human,D1,R2,0,1,0,3
+I13,2,Elasticity vs. Slope,Apply,Human,D1,R3,0,0,0,3
+I13,2,Elasticity vs. Slope,Apply,Human,D2,R1,0,0,1,4
+I13,2,Elasticity vs. Slope,Apply,Human,D2,R2,0,1,0,4
+I13,2,Elasticity vs. Slope,Apply,Human,D2,R3,0,0,0,4
+I13,2,Elasticity vs. Slope,Apply,Human,D3,R1,1,1,0,4
+I13,2,Elasticity vs. Slope,Apply,Human,D3,R2,0,1,0,3
+I13,2,Elasticity vs. Slope,Apply,Human,D3,R3,0,1,0,4
+I13,2,Elasticity vs. Slope,Apply,LLM_ZeroShot,D1,R1,1,1,0,1
+I13,2,Elasticity vs. Slope,Apply,LLM_ZeroShot,D1,R2,1,1,0,1
+I13,2,Elasticity vs. Slope,Apply,LLM_ZeroShot,D1,R3,1,1,0,1
+I13,2,Elasticity vs. Slope,Apply,LLM_ZeroShot,D2,R1,0,1,1,3
+I13,2,Elasticity vs. Slope,Apply,LLM_ZeroShot,D2,R2,0,1,1,3
+I13,2,Elasticity vs. Slope,Apply,LLM_ZeroShot,D2,R3,0,1,1,3
+I13,2,Elasticity vs. Slope,Apply,LLM_ZeroShot,D3,R1,0,0,1,2
+I13,2,Elasticity vs. Slope,Apply,LLM_ZeroShot,D3,R2,0,1,1,2
+I13,2,Elasticity vs. Slope,Apply,LLM_ZeroShot,D3,R3,0,0,1,2
+I13,2,Elasticity vs. Slope,Apply,LLM_MisconceptionAware,D1,R1,0,1,0,3
+I13,2,Elasticity vs. Slope,Apply,LLM_MisconceptionAware,D1,R2,0,1,0,2
+I13,2,Elasticity vs. Slope,Apply,LLM_MisconceptionAware,D1,R3,0,1,0,3
+I13,2,Elasticity vs. Slope,Apply,LLM_MisconceptionAware,D2,R1,0,0,1,3
+I13,2,Elasticity vs. Slope,Apply,LLM_MisconceptionAware,D2,R2,0,1,0,3
+I13,2,Elasticity vs. Slope,Apply,LLM_MisconceptionAware,D2,R3,0,0,0,3
+I13,2,Elasticity vs. Slope,Apply,LLM_MisconceptionAware,D3,R1,1,1,1,2
+I13,2,Elasticity vs. Slope,Apply,LLM_MisconceptionAware,D3,R2,1,1,1,2
+I13,2,Elasticity vs. Slope,Apply,LLM_MisconceptionAware,D3,R3,1,1,1,2
+I14,2,Marginal vs. Total Product,Analyze,Human,D1,R1,0,1,0,3
+I14,2,Marginal vs. Total Product,Analyze,Human,D1,R2,0,1,0,3
+I14,2,Marginal vs. Total Product,Analyze,Human,D1,R3,0,1,0,3
+I14,2,Marginal vs. Total Product,Analyze,Human,D2,R1,0,1,0,3
+I14,2,Marginal vs. Total Product,Analyze,Human,D2,R2,0,1,0,3
+I14,2,Marginal vs. Total Product,Analyze,Human,D2,R3,0,1,0,3
+I14,2,Marginal vs. Total Product,Analyze,Human,D3,R1,0,1,0,4
+I14,2,Marginal vs. Total Product,Analyze,Human,D3,R2,0,1,0,3
+I14,2,Marginal vs. Total Product,Analyze,Human,D3,R3,0,1,0,4
+I14,2,Marginal vs. Total Product,Analyze,LLM_ZeroShot,D1,R1,0,0,0,3
+I14,2,Marginal vs. Total Product,Analyze,LLM_ZeroShot,D1,R2,0,0,1,3
+I14,2,Marginal vs. Total Product,Analyze,LLM_ZeroShot,D1,R3,0,1,0,2
+I14,2,Marginal vs. Total Product,Analyze,LLM_ZeroShot,D2,R1,1,0,1,3
+I14,2,Marginal vs. Total Product,Analyze,LLM_ZeroShot,D2,R2,1,0,1,3
+I14,2,Marginal vs. Total Product,Analyze,LLM_ZeroShot,D2,R3,0,0,0,4
+I14,2,Marginal vs. Total Product,Analyze,LLM_ZeroShot,D3,R1,0,0,0,2
+I14,2,Marginal vs. Total Product,Analyze,LLM_ZeroShot,D3,R2,0,0,0,2
+I14,2,Marginal vs. Total Product,Analyze,LLM_ZeroShot,D3,R3,0,0,0,2
+I14,2,Marginal vs. Total Product,Analyze,LLM_MisconceptionAware,D1,R1,0,0,0,3
+I14,2,Marginal vs. Total Product,Analyze,LLM_MisconceptionAware,D1,R2,0,0,0,3
+I14,2,Marginal vs. Total Product,Analyze,LLM_MisconceptionAware,D1,R3,0,0,0,3
+I14,2,Marginal vs. Total Product,Analyze,LLM_MisconceptionAware,D2,R1,0,1,0,3
+I14,2,Marginal vs. Total Product,Analyze,LLM_MisconceptionAware,D2,R2,0,1,0,3
+I14,2,Marginal vs. Total Product,Analyze,LLM_MisconceptionAware,D2,R3,0,1,0,3
+I14,2,Marginal vs. Total Product,Analyze,LLM_MisconceptionAware,D3,R1,0,1,1,3
+I14,2,Marginal vs. Total Product,Analyze,LLM_MisconceptionAware,D3,R2,0,1,0,3
+I14,2,Marginal vs. Total Product,Analyze,LLM_MisconceptionAware,D3,R3,0,0,0,3
+I15,2,Inflation vs. Price Level,Understand,Human,D1,R1,0,1,1,4
+I15,2,Inflation vs. Price Level,Understand,Human,D1,R2,0,0,1,4
+I15,2,Inflation vs. Price Level,Understand,Human,D1,R3,0,1,1,4
+I15,2,Inflation vs. Price Level,Understand,Human,D2,R1,0,0,0,3
+I15,2,Inflation vs. Price Level,Understand,Human,D2,R2,0,1,1,3
+I15,2,Inflation vs. Price Level,Understand,Human,D2,R3,0,1,0,3
+I15,2,Inflation vs. Price Level,Understand,Human,D3,R1,0,1,0,4
+I15,2,Inflation vs. Price Level,Understand,Human,D3,R2,0,1,0,4
+I15,2,Inflation vs. Price Level,Understand,Human,D3,R3,0,1,0,3
+I15,2,Inflation vs. Price Level,Understand,LLM_ZeroShot,D1,R1,0,1,0,2
+I15,2,Inflation vs. Price Level,Understand,LLM_ZeroShot,D1,R2,0,1,0,1
+I15,2,Inflation vs. Price Level,Understand,LLM_ZeroShot,D1,R3,0,0,1,2
+I15,2,Inflation vs. Price Level,Understand,LLM_ZeroShot,D2,R1,0,0,0,2
+I15,2,Inflation vs. Price Level,Understand,LLM_ZeroShot,D2,R2,0,0,0,2
+I15,2,Inflation vs. Price Level,Understand,LLM_ZeroShot,D2,R3,0,0,1,2
+I15,2,Inflation vs. Price Level,Understand,LLM_ZeroShot,D3,R1,0,0,1,4
+I15,2,Inflation vs. Price Level,Understand,LLM_ZeroShot,D3,R2,1,0,1,3
+I15,2,Inflation vs. Price Level,Understand,LLM_ZeroShot,D3,R3,0,0,1,3
+I15,2,Inflation vs. Price Level,Understand,LLM_MisconceptionAware,D1,R1,0,1,1,3
+I15,2,Inflation vs. Price Level,Understand,LLM_MisconceptionAware,D1,R2,0,1,1,3
+I15,2,Inflation vs. Price Level,Understand,LLM_MisconceptionAware,D1,R3,1,1,1,3
+I15,2,Inflation vs. Price Level,Understand,LLM_MisconceptionAware,D2,R1,0,1,1,3
+I15,2,Inflation vs. Price Level,Understand,LLM_MisconceptionAware,D2,R2,0,1,1,4
+I15,2,Inflation vs. Price Level,Understand,LLM_MisconceptionAware,D2,R3,0,1,0,2
+I15,2,Inflation vs. Price Level,Understand,LLM_MisconceptionAware,D3,R1,0,0,0,3
+I15,2,Inflation vs. Price Level,Understand,LLM_MisconceptionAware,D3,R2,0,0,0,3
+I15,2,Inflation vs. Price Level,Understand,LLM_MisconceptionAware,D3,R3,0,0,0,3
+I16,2,GDP Inclusions,Apply,Human,D1,R1,0,1,0,2
+I16,2,GDP Inclusions,Apply,Human,D1,R2,0,0,0,3
+I16,2,GDP Inclusions,Apply,Human,D1,R3,1,0,0,3
+I16,2,GDP Inclusions,Apply,Human,D2,R1,1,1,0,1
+I16,2,GDP Inclusions,Apply,Human,D2,R2,0,1,1,3
+I16,2,GDP Inclusions,Apply,Human,D2,R3,1,1,1,3
+I16,2,GDP Inclusions,Apply,Human,D3,R1,0,1,0,4
+I16,2,GDP Inclusions,Apply,Human,D3,R2,0,1,0,4
+I16,2,GDP Inclusions,Apply,Human,D3,R3,0,1,0,4
+I16,2,GDP Inclusions,Apply,LLM_ZeroShot,D1,R1,1,1,0,2
+I16,2,GDP Inclusions,Apply,LLM_ZeroShot,D1,R2,1,0,1,1
+I16,2,GDP Inclusions,Apply,LLM_ZeroShot,D1,R3,1,1,0,2
+I16,2,GDP Inclusions,Apply,LLM_ZeroShot,D2,R1,0,0,0,2
+I16,2,GDP Inclusions,Apply,LLM_ZeroShot,D2,R2,0,0,0,2
+I16,2,GDP Inclusions,Apply,LLM_ZeroShot,D2,R3,1,0,0,2
+I16,2,GDP Inclusions,Apply,LLM_ZeroShot,D3,R1,1,1,0,3
+I16,2,GDP Inclusions,Apply,LLM_ZeroShot,D3,R2,0,1,1,3
+I16,2,GDP Inclusions,Apply,LLM_ZeroShot,D3,R3,1,1,0,3
+I16,2,GDP Inclusions,Apply,LLM_MisconceptionAware,D1,R1,0,1,1,3
+I16,2,GDP Inclusions,Apply,LLM_MisconceptionAware,D1,R2,0,0,0,3
+I16,2,GDP Inclusions,Apply,LLM_MisconceptionAware,D1,R3,0,0,0,3
+I16,2,GDP Inclusions,Apply,LLM_MisconceptionAware,D2,R1,0,1,0,3
+I16,2,GDP Inclusions,Apply,LLM_MisconceptionAware,D2,R2,1,0,0,3
+I16,2,GDP Inclusions,Apply,LLM_MisconceptionAware,D2,R3,0,1,0,2
+I16,2,GDP Inclusions,Apply,LLM_MisconceptionAware,D3,R1,0,1,0,2
+I16,2,GDP Inclusions,Apply,LLM_MisconceptionAware,D3,R2,0,1,0,2
+I16,2,GDP Inclusions,Apply,LLM_MisconceptionAware,D3,R3,0,1,1,2
+I17,2,Supply vs. Stock,Remember,Human,D1,R1,0,1,1,3
+I17,2,Supply vs. Stock,Remember,Human,D1,R2,1,1,0,3
+I17,2,Supply vs. Stock,Remember,Human,D1,R3,0,1,0,3
+I17,2,Supply vs. Stock,Remember,Human,D2,R1,0,0,0,3
+I17,2,Supply vs. Stock,Remember,Human,D2,R2,0,0,0,3
+I17,2,Supply vs. Stock,Remember,Human,D2,R3,0,0,0,3
+I17,2,Supply vs. Stock,Remember,Human,D3,R1,0,0,0,3
+I17,2,Supply vs. Stock,Remember,Human,D3,R2,0,1,0,3
+I17,2,Supply vs. Stock,Remember,Human,D3,R3,1,0,0,3
+I17,2,Supply vs. Stock,Remember,LLM_ZeroShot,D1,R1,0,1,0,3
+I17,2,Supply vs. Stock,Remember,LLM_ZeroShot,D1,R2,0,0,0,3
+I17,2,Supply vs. Stock,Remember,LLM_ZeroShot,D1,R3,0,1,0,3
+I17,2,Supply vs. Stock,Remember,LLM_ZeroShot,D2,R1,1,0,0,1
+I17,2,Supply vs. Stock,Remember,LLM_ZeroShot,D2,R2,1,0,0,2
+I17,2,Supply vs. Stock,Remember,LLM_ZeroShot,D2,R3,1,0,0,3
+I17,2,Supply vs. Stock,Remember,LLM_ZeroShot,D3,R1,0,1,0,2
+I17,2,Supply vs. Stock,Remember,LLM_ZeroShot,D3,R2,0,1,0,2
+I17,2,Supply vs. Stock,Remember,LLM_ZeroShot,D3,R3,0,1,0,2
+I17,2,Supply vs. Stock,Remember,LLM_MisconceptionAware,D1,R1,0,1,0,3
+I17,2,Supply vs. Stock,Remember,LLM_MisconceptionAware,D1,R2,0,1,0,3
+I17,2,Supply vs. Stock,Remember,LLM_MisconceptionAware,D1,R3,0,1,0,3
+I17,2,Supply vs. Stock,Remember,LLM_MisconceptionAware,D2,R1,0,0,0,4
+I17,2,Supply vs. Stock,Remember,LLM_MisconceptionAware,D2,R2,0,1,0,4
+I17,2,Supply vs. Stock,Remember,LLM_MisconceptionAware,D2,R3,0,1,0,4
+I17,2,Supply vs. Stock,Remember,LLM_MisconceptionAware,D3,R1,0,0,1,3
+I17,2,Supply vs. Stock,Remember,LLM_MisconceptionAware,D3,R2,1,1,1,3
+I17,2,Supply vs. Stock,Remember,LLM_MisconceptionAware,D3,R3,1,1,1,3
+I18,2,Nominal vs. Real Income,Apply,Human,D1,R1,0,1,0,4
+I18,2,Nominal vs. Real Income,Apply,Human,D1,R2,0,1,1,4
+I18,2,Nominal vs. Real Income,Apply,Human,D1,R3,0,1,0,4
+I18,2,Nominal vs. Real Income,Apply,Human,D2,R1,0,1,0,4
+I18,2,Nominal vs. Real Income,Apply,Human,D2,R2,0,1,0,3
+I18,2,Nominal vs. Real Income,Apply,Human,D2,R3,0,1,0,3
+I18,2,Nominal vs. Real Income,Apply,Human,D3,R1,0,1,0,2
+I18,2,Nominal vs. Real Income,Apply,Human,D3,R2,0,1,0,2
+I18,2,Nominal vs. Real Income,Apply,Human,D3,R3,0,1,0,2
+I18,2,Nominal vs. Real Income,Apply,LLM_ZeroShot,D1,R1,1,0,0,1
+I18,2,Nominal vs. Real Income,Apply,LLM_ZeroShot,D1,R2,0,0,0,2
+I18,2,Nominal vs. Real Income,Apply,LLM_ZeroShot,D1,R3,1,0,0,2
+I18,2,Nominal vs. Real Income,Apply,LLM_ZeroShot,D2,R1,0,1,1,1
+I18,2,Nominal vs. Real Income,Apply,LLM_ZeroShot,D2,R2,1,0,1,1
+I18,2,Nominal vs. Real Income,Apply,LLM_ZeroShot,D2,R3,1,0,1,1
+I18,2,Nominal vs. Real Income,Apply,LLM_ZeroShot,D3,R1,1,0,1,2
+I18,2,Nominal vs. Real Income,Apply,LLM_ZeroShot,D3,R2,1,0,0,2
+I18,2,Nominal vs. Real Income,Apply,LLM_ZeroShot,D3,R3,1,0,1,2
+I18,2,Nominal vs. Real Income,Apply,LLM_MisconceptionAware,D1,R1,0,1,0,3
+I18,2,Nominal vs. Real Income,Apply,LLM_MisconceptionAware,D1,R2,0,1,0,3
+I18,2,Nominal vs. Real Income,Apply,LLM_MisconceptionAware,D1,R3,0,1,0,4
+I18,2,Nominal vs. Real Income,Apply,LLM_MisconceptionAware,D2,R1,1,1,1,3
+I18,2,Nominal vs. Real Income,Apply,LLM_MisconceptionAware,D2,R2,1,1,1,3
+I18,2,Nominal vs. Real Income,Apply,LLM_MisconceptionAware,D2,R3,1,1,1,3
+I18,2,Nominal vs. Real Income,Apply,LLM_MisconceptionAware,D3,R1,0,1,0,4
+I18,2,Nominal vs. Real Income,Apply,LLM_MisconceptionAware,D3,R2,0,1,1,4
+I18,2,Nominal vs. Real Income,Apply,LLM_MisconceptionAware,D3,R3,0,1,0,4
+I19,2,Consumer Surplus,Understand,Human,D1,R1,0,1,0,4
+I19,2,Consumer Surplus,Understand,Human,D1,R2,0,1,0,4
+I19,2,Consumer Surplus,Understand,Human,D1,R3,0,0,0,4
+I19,2,Consumer Surplus,Understand,Human,D2,R1,0,1,1,3
+I19,2,Consumer Surplus,Understand,Human,D2,R2,0,1,0,3
+I19,2,Consumer Surplus,Understand,Human,D2,R3,0,1,1,3
+I19,2,Consumer Surplus,Understand,Human,D3,R1,1,1,0,3
+I19,2,Consumer Surplus,Understand,Human,D3,R2,1,0,0,3
+I19,2,Consumer Surplus,Understand,Human,D3,R3,1,1,0,2
+I19,2,Consumer Surplus,Understand,LLM_ZeroShot,D1,R1,0,0,0,3
+I19,2,Consumer Surplus,Understand,LLM_ZeroShot,D1,R2,0,0,0,2
+I19,2,Consumer Surplus,Understand,LLM_ZeroShot,D1,R3,0,0,0,2
+I19,2,Consumer Surplus,Understand,LLM_ZeroShot,D2,R1,0,1,1,3
+I19,2,Consumer Surplus,Understand,LLM_ZeroShot,D2,R2,0,1,0,2
+I19,2,Consumer Surplus,Understand,LLM_ZeroShot,D2,R3,0,1,0,2
+I19,2,Consumer Surplus,Understand,LLM_ZeroShot,D3,R1,0,0,0,3
+I19,2,Consumer Surplus,Understand,LLM_ZeroShot,D3,R2,0,0,0,3
+I19,2,Consumer Surplus,Understand,LLM_ZeroShot,D3,R3,0,0,0,3
+I19,2,Consumer Surplus,Understand,LLM_MisconceptionAware,D1,R1,0,1,0,4
+I19,2,Consumer Surplus,Understand,LLM_MisconceptionAware,D1,R2,0,1,0,4
+I19,2,Consumer Surplus,Understand,LLM_MisconceptionAware,D1,R3,0,1,0,4
+I19,2,Consumer Surplus,Understand,LLM_MisconceptionAware,D2,R1,1,1,0,2
+I19,2,Consumer Surplus,Understand,LLM_MisconceptionAware,D2,R2,0,1,0,2
+I19,2,Consumer Surplus,Understand,LLM_MisconceptionAware,D2,R3,1,0,1,2
+I19,2,Consumer Surplus,Understand,LLM_MisconceptionAware,D3,R1,0,1,0,4
+I19,2,Consumer Surplus,Understand,LLM_MisconceptionAware,D3,R2,1,1,0,3
+I19,2,Consumer Surplus,Understand,LLM_MisconceptionAware,D3,R3,0,0,0,3
+I20,2,Total Revenue & Price Change,Analyze,Human,D1,R1,0,1,0,3
+I20,2,Total Revenue & Price Change,Analyze,Human,D1,R2,0,1,0,3
+I20,2,Total Revenue & Price Change,Analyze,Human,D1,R3,0,1,0,2
+I20,2,Total Revenue & Price Change,Analyze,Human,D2,R1,0,1,0,3
+I20,2,Total Revenue & Price Change,Analyze,Human,D2,R2,0,1,0,3
+I20,2,Total Revenue & Price Change,Analyze,Human,D2,R3,0,1,0,4
+I20,2,Total Revenue & Price Change,Analyze,Human,D3,R1,0,0,0,3
+I20,2,Total Revenue & Price Change,Analyze,Human,D3,R2,0,0,0,4
+I20,2,Total Revenue & Price Change,Analyze,Human,D3,R3,0,0,0,3
+I20,2,Total Revenue & Price Change,Analyze,LLM_ZeroShot,D1,R1,1,1,0,2
+I20,2,Total Revenue & Price Change,Analyze,LLM_ZeroShot,D1,R2,1,1,1,2
+I20,2,Total Revenue & Price Change,Analyze,LLM_ZeroShot,D1,R3,1,1,0,2
+I20,2,Total Revenue & Price Change,Analyze,LLM_ZeroShot,D2,R1,0,0,1,3
+I20,2,Total Revenue & Price Change,Analyze,LLM_ZeroShot,D2,R2,1,0,0,3
+I20,2,Total Revenue & Price Change,Analyze,LLM_ZeroShot,D2,R3,1,0,0,2
+I20,2,Total Revenue & Price Change,Analyze,LLM_ZeroShot,D3,R1,1,0,0,2
+I20,2,Total Revenue & Price Change,Analyze,LLM_ZeroShot,D3,R2,0,0,0,2
+I20,2,Total Revenue & Price Change,Analyze,LLM_ZeroShot,D3,R3,1,0,0,2
+I20,2,Total Revenue & Price Change,Analyze,LLM_MisconceptionAware,D1,R1,0,0,0,4
+I20,2,Total Revenue & Price Change,Analyze,LLM_MisconceptionAware,D1,R2,0,0,0,3
+I20,2,Total Revenue & Price Change,Analyze,LLM_MisconceptionAware,D1,R3,0,0,1,3
+I20,2,Total Revenue & Price Change,Analyze,LLM_MisconceptionAware,D2,R1,0,1,0,3
+I20,2,Total Revenue & Price Change,Analyze,LLM_MisconceptionAware,D2,R2,0,1,0,3
+I20,2,Total Revenue & Price Change,Analyze,LLM_MisconceptionAware,D2,R3,0,1,0,3
+I20,2,Total Revenue & Price Change,Analyze,LLM_MisconceptionAware,D3,R1,0,1,0,4
+I20,2,Total Revenue & Price Change,Analyze,LLM_MisconceptionAware,D3,R2,1,1,0,4
+I20,2,Total Revenue & Price Change,Analyze,LLM_MisconceptionAware,D3,R3,0,1,0,4
+I21,3,Demand vs. Quantity Demanded,Remember,Human,D1,R1,0,0,0,3
+I21,3,Demand vs. Quantity Demanded,Remember,Human,D1,R2,0,0,0,3
+I21,3,Demand vs. Quantity Demanded,Remember,Human,D1,R3,0,0,0,4
+I21,3,Demand vs. Quantity Demanded,Remember,Human,D2,R1,0,1,0,3
+I21,3,Demand vs. Quantity Demanded,Remember,Human,D2,R2,0,0,0,3
+I21,3,Demand vs. Quantity Demanded,Remember,Human,D2,R3,0,1,0,3
+I21,3,Demand vs. Quantity Demanded,Remember,Human,D3,R1,1,0,0,4
+I21,3,Demand vs. Quantity Demanded,Remember,Human,D3,R2,0,0,0,4
+I21,3,Demand vs. Quantity Demanded,Remember,Human,D3,R3,0,0,0,4
+I21,3,Demand vs. Quantity Demanded,Remember,LLM_ZeroShot,D1,R1,1,0,0,2
+I21,3,Demand vs. Quantity Demanded,Remember,LLM_ZeroShot,D1,R2,1,0,0,3
+I21,3,Demand vs. Quantity Demanded,Remember,LLM_ZeroShot,D1,R3,1,1,0,3
+I21,3,Demand vs. Quantity Demanded,Remember,LLM_ZeroShot,D2,R1,0,0,1,2
+I21,3,Demand vs. Quantity Demanded,Remember,LLM_ZeroShot,D2,R2,1,0,1,2
+I21,3,Demand vs. Quantity Demanded,Remember,LLM_ZeroShot,D2,R3,0,0,1,2
+I21,3,Demand vs. Quantity Demanded,Remember,LLM_ZeroShot,D3,R1,0,1,0,3
+I21,3,Demand vs. Quantity Demanded,Remember,LLM_ZeroShot,D3,R2,0,0,0,3
+I21,3,Demand vs. Quantity Demanded,Remember,LLM_ZeroShot,D3,R3,0,1,1,3
+I21,3,Demand vs. Quantity Demanded,Remember,LLM_MisconceptionAware,D1,R1,1,0,0,1
+I21,3,Demand vs. Quantity Demanded,Remember,LLM_MisconceptionAware,D1,R2,0,0,0,3
+I21,3,Demand vs. Quantity Demanded,Remember,LLM_MisconceptionAware,D1,R3,1,0,0,2
+I21,3,Demand vs. Quantity Demanded,Remember,LLM_MisconceptionAware,D2,R1,0,0,0,4
+I21,3,Demand vs. Quantity Demanded,Remember,LLM_MisconceptionAware,D2,R2,0,1,0,4
+I21,3,Demand vs. Quantity Demanded,Remember,LLM_MisconceptionAware,D2,R3,0,0,0,4
+I21,3,Demand vs. Quantity Demanded,Remember,LLM_MisconceptionAware,D3,R1,0,1,1,4
+I21,3,Demand vs. Quantity Demanded,Remember,LLM_MisconceptionAware,D3,R2,0,1,0,3
+I21,3,Demand vs. Quantity Demanded,Remember,LLM_MisconceptionAware,D3,R3,1,1,0,3
+I22,3,Opportunity Cost,Understand,Human,D1,R1,1,1,0,3
+I22,3,Opportunity Cost,Understand,Human,D1,R2,0,0,0,3
+I22,3,Opportunity Cost,Understand,Human,D1,R3,0,1,0,2
+I22,3,Opportunity Cost,Understand,Human,D2,R1,0,1,0,4
+I22,3,Opportunity Cost,Understand,Human,D2,R2,0,1,0,3
+I22,3,Opportunity Cost,Understand,Human,D2,R3,0,1,0,3
+I22,3,Opportunity Cost,Understand,Human,D3,R1,1,1,0,4
+I22,3,Opportunity Cost,Understand,Human,D3,R2,0,1,0,3
+I22,3,Opportunity Cost,Understand,Human,D3,R3,0,1,1,3
+I22,3,Opportunity Cost,Understand,LLM_ZeroShot,D1,R1,1,0,0,3
+I22,3,Opportunity Cost,Understand,LLM_ZeroShot,D1,R2,1,0,0,2
+I22,3,Opportunity Cost,Understand,LLM_ZeroShot,D1,R3,1,0,0,3
+I22,3,Opportunity Cost,Understand,LLM_ZeroShot,D2,R1,0,0,0,3
+I22,3,Opportunity Cost,Understand,LLM_ZeroShot,D2,R2,1,0,0,3
+I22,3,Opportunity Cost,Understand,LLM_ZeroShot,D2,R3,0,1,0,3
+I22,3,Opportunity Cost,Understand,LLM_ZeroShot,D3,R1,0,0,0,2
+I22,3,Opportunity Cost,Understand,LLM_ZeroShot,D3,R2,0,0,0,2
+I22,3,Opportunity Cost,Understand,LLM_ZeroShot,D3,R3,0,0,0,2
+I22,3,Opportunity Cost,Understand,LLM_MisconceptionAware,D1,R1,0,0,0,3
+I22,3,Opportunity Cost,Understand,LLM_MisconceptionAware,D1,R2,0,0,0,3
+I22,3,Opportunity Cost,Understand,LLM_MisconceptionAware,D1,R3,0,0,0,4
+I22,3,Opportunity Cost,Understand,LLM_MisconceptionAware,D2,R1,1,1,1,3
+I22,3,Opportunity Cost,Understand,LLM_MisconceptionAware,D2,R2,0,1,1,3
+I22,3,Opportunity Cost,Understand,LLM_MisconceptionAware,D2,R3,0,1,1,3
+I22,3,Opportunity Cost,Understand,LLM_MisconceptionAware,D3,R1,0,0,0,3
+I22,3,Opportunity Cost,Understand,LLM_MisconceptionAware,D3,R2,0,1,0,3
+I22,3,Opportunity Cost,Understand,LLM_MisconceptionAware,D3,R3,0,1,0,3
+I23,3,Elasticity vs. Slope,Apply,Human,D1,R1,0,1,0,3
+I23,3,Elasticity vs. Slope,Apply,Human,D1,R2,0,1,1,3
+I23,3,Elasticity vs. Slope,Apply,Human,D1,R3,1,1,0,2
+I23,3,Elasticity vs. Slope,Apply,Human,D2,R1,0,1,0,2
+I23,3,Elasticity vs. Slope,Apply,Human,D2,R2,0,1,0,3
+I23,3,Elasticity vs. Slope,Apply,Human,D2,R3,0,1,0,3
+I23,3,Elasticity vs. Slope,Apply,Human,D3,R1,0,0,0,4
+I23,3,Elasticity vs. Slope,Apply,Human,D3,R2,0,1,0,3
+I23,3,Elasticity vs. Slope,Apply,Human,D3,R3,1,1,0,4
+I23,3,Elasticity vs. Slope,Apply,LLM_ZeroShot,D1,R1,0,0,1,1
+I23,3,Elasticity vs. Slope,Apply,LLM_ZeroShot,D1,R2,0,1,1,2
+I23,3,Elasticity vs. Slope,Apply,LLM_ZeroShot,D1,R3,0,0,1,2
+I23,3,Elasticity vs. Slope,Apply,LLM_ZeroShot,D2,R1,1,0,1,2
+I23,3,Elasticity vs. Slope,Apply,LLM_ZeroShot,D2,R2,1,1,1,2
+I23,3,Elasticity vs. Slope,Apply,LLM_ZeroShot,D2,R3,1,0,1,1
+I23,3,Elasticity vs. Slope,Apply,LLM_ZeroShot,D3,R1,1,0,1,2
+I23,3,Elasticity vs. Slope,Apply,LLM_ZeroShot,D3,R2,1,0,0,2
+I23,3,Elasticity vs. Slope,Apply,LLM_ZeroShot,D3,R3,1,1,0,3
+I23,3,Elasticity vs. Slope,Apply,LLM_MisconceptionAware,D1,R1,0,0,0,3
+I23,3,Elasticity vs. Slope,Apply,LLM_MisconceptionAware,D1,R2,0,0,0,3
+I23,3,Elasticity vs. Slope,Apply,LLM_MisconceptionAware,D1,R3,0,0,0,3
+I23,3,Elasticity vs. Slope,Apply,LLM_MisconceptionAware,D2,R1,0,1,0,2
+I23,3,Elasticity vs. Slope,Apply,LLM_MisconceptionAware,D2,R2,0,1,0,2
+I23,3,Elasticity vs. Slope,Apply,LLM_MisconceptionAware,D2,R3,0,0,0,2
+I23,3,Elasticity vs. Slope,Apply,LLM_MisconceptionAware,D3,R1,0,0,0,3
+I23,3,Elasticity vs. Slope,Apply,LLM_MisconceptionAware,D3,R2,0,1,0,4
+I23,3,Elasticity vs. Slope,Apply,LLM_MisconceptionAware,D3,R3,0,1,0,3
+I24,3,Marginal vs. Total Product,Analyze,Human,D1,R1,0,0,0,4
+I24,3,Marginal vs. Total Product,Analyze,Human,D1,R2,0,0,0,3
+I24,3,Marginal vs. Total Product,Analyze,Human,D1,R3,0,0,0,3
+I24,3,Marginal vs. Total Product,Analyze,Human,D2,R1,0,1,0,3
+I24,3,Marginal vs. Total Product,Analyze,Human,D2,R2,0,1,0,3
+I24,3,Marginal vs. Total Product,Analyze,Human,D2,R3,0,0,1,3
+I24,3,Marginal vs. Total Product,Analyze,Human,D3,R1,0,1,0,4
+I24,3,Marginal vs. Total Product,Analyze,Human,D3,R2,0,1,0,4
+I24,3,Marginal vs. Total Product,Analyze,Human,D3,R3,0,1,0,4
+I24,3,Marginal vs. Total Product,Analyze,LLM_ZeroShot,D1,R1,1,1,0,2
+I24,3,Marginal vs. Total Product,Analyze,LLM_ZeroShot,D1,R2,0,0,1,2
+I24,3,Marginal vs. Total Product,Analyze,LLM_ZeroShot,D1,R3,1,1,1,2
+I24,3,Marginal vs. Total Product,Analyze,LLM_ZeroShot,D2,R1,1,0,1,2
+I24,3,Marginal vs. Total Product,Analyze,LLM_ZeroShot,D2,R2,0,0,1,2
+I24,3,Marginal vs. Total Product,Analyze,LLM_ZeroShot,D2,R3,0,0,1,1
+I24,3,Marginal vs. Total Product,Analyze,LLM_ZeroShot,D3,R1,0,1,0,3
+I24,3,Marginal vs. Total Product,Analyze,LLM_ZeroShot,D3,R2,0,1,0,2
+I24,3,Marginal vs. Total Product,Analyze,LLM_ZeroShot,D3,R3,0,1,0,2
+I24,3,Marginal vs. Total Product,Analyze,LLM_MisconceptionAware,D1,R1,0,1,0,3
+I24,3,Marginal vs. Total Product,Analyze,LLM_MisconceptionAware,D1,R2,0,1,0,4
+I24,3,Marginal vs. Total Product,Analyze,LLM_MisconceptionAware,D1,R3,0,1,0,3
+I24,3,Marginal vs. Total Product,Analyze,LLM_MisconceptionAware,D2,R1,1,1,1,4
+I24,3,Marginal vs. Total Product,Analyze,LLM_MisconceptionAware,D2,R2,0,1,1,4
+I24,3,Marginal vs. Total Product,Analyze,LLM_MisconceptionAware,D2,R3,1,1,1,4
+I24,3,Marginal vs. Total Product,Analyze,LLM_MisconceptionAware,D3,R1,0,0,1,3
+I24,3,Marginal vs. Total Product,Analyze,LLM_MisconceptionAware,D3,R2,0,0,0,3
+I24,3,Marginal vs. Total Product,Analyze,LLM_MisconceptionAware,D3,R3,0,0,0,3
+I25,3,Inflation vs. Price Level,Understand,Human,D1,R1,0,0,0,3
+I25,3,Inflation vs. Price Level,Understand,Human,D1,R2,0,0,0,3
+I25,3,Inflation vs. Price Level,Understand,Human,D1,R3,0,0,0,3
+I25,3,Inflation vs. Price Level,Understand,Human,D2,R1,0,0,0,3
+I25,3,Inflation vs. Price Level,Understand,Human,D2,R2,0,0,0,2
+I25,3,Inflation vs. Price Level,Understand,Human,D2,R3,0,0,1,4
+I25,3,Inflation vs. Price Level,Understand,Human,D3,R1,0,0,0,3
+I25,3,Inflation vs. Price Level,Understand,Human,D3,R2,0,0,0,4
+I25,3,Inflation vs. Price Level,Understand,Human,D3,R3,0,0,0,3
+I25,3,Inflation vs. Price Level,Understand,LLM_ZeroShot,D1,R1,0,1,1,3
+I25,3,Inflation vs. Price Level,Understand,LLM_ZeroShot,D1,R2,0,1,1,3
+I25,3,Inflation vs. Price Level,Understand,LLM_ZeroShot,D1,R3,1,1,0,3
+I25,3,Inflation vs. Price Level,Understand,LLM_ZeroShot,D2,R1,1,1,0,2
+I25,3,Inflation vs. Price Level,Understand,LLM_ZeroShot,D2,R2,1,0,0,2
+I25,3,Inflation vs. Price Level,Understand,LLM_ZeroShot,D2,R3,1,0,0,2
+I25,3,Inflation vs. Price Level,Understand,LLM_ZeroShot,D3,R1,0,0,0,2
+I25,3,Inflation vs. Price Level,Understand,LLM_ZeroShot,D3,R2,0,0,1,2
+I25,3,Inflation vs. Price Level,Understand,LLM_ZeroShot,D3,R3,0,0,1,2
+I25,3,Inflation vs. Price Level,Understand,LLM_MisconceptionAware,D1,R1,0,1,1,2
+I25,3,Inflation vs. Price Level,Understand,LLM_MisconceptionAware,D1,R2,1,1,1,2
+I25,3,Inflation vs. Price Level,Understand,LLM_MisconceptionAware,D1,R3,1,1,0,2
+I25,3,Inflation vs. Price Level,Understand,LLM_MisconceptionAware,D2,R1,0,0,0,3
+I25,3,Inflation vs. Price Level,Understand,LLM_MisconceptionAware,D2,R2,0,0,0,3
+I25,3,Inflation vs. Price Level,Understand,LLM_MisconceptionAware,D2,R3,0,0,0,3
+I25,3,Inflation vs. Price Level,Understand,LLM_MisconceptionAware,D3,R1,0,1,0,3
+I25,3,Inflation vs. Price Level,Understand,LLM_MisconceptionAware,D3,R2,0,0,1,3
+I25,3,Inflation vs. Price Level,Understand,LLM_MisconceptionAware,D3,R3,0,1,0,3
+I26,3,GDP Inclusions,Apply,Human,D1,R1,0,1,0,3
+I26,3,GDP Inclusions,Apply,Human,D1,R2,0,1,0,3
+I26,3,GDP Inclusions,Apply,Human,D1,R3,1,1,0,2
+I26,3,GDP Inclusions,Apply,Human,D2,R1,0,1,0,3
+I26,3,GDP Inclusions,Apply,Human,D2,R2,0,1,0,3
+I26,3,GDP Inclusions,Apply,Human,D2,R3,0,0,0,3
+I26,3,GDP Inclusions,Apply,Human,D3,R1,0,1,0,4
+I26,3,GDP Inclusions,Apply,Human,D3,R2,1,1,0,4
+I26,3,GDP Inclusions,Apply,Human,D3,R3,1,1,0,4
+I26,3,GDP Inclusions,Apply,LLM_ZeroShot,D1,R1,0,0,1,4
+I26,3,GDP Inclusions,Apply,LLM_ZeroShot,D1,R2,0,0,1,3
+I26,3,GDP Inclusions,Apply,LLM_ZeroShot,D1,R3,0,0,1,3
+I26,3,GDP Inclusions,Apply,LLM_ZeroShot,D2,R1,0,0,1,2
+I26,3,GDP Inclusions,Apply,LLM_ZeroShot,D2,R2,0,0,0,2
+I26,3,GDP Inclusions,Apply,LLM_ZeroShot,D2,R3,0,0,0,2
+I26,3,GDP Inclusions,Apply,LLM_ZeroShot,D3,R1,1,1,0,1
+I26,3,GDP Inclusions,Apply,LLM_ZeroShot,D3,R2,1,1,0,2
+I26,3,GDP Inclusions,Apply,LLM_ZeroShot,D3,R3,0,1,0,1
+I26,3,GDP Inclusions,Apply,LLM_MisconceptionAware,D1,R1,0,1,0,2
+I26,3,GDP Inclusions,Apply,LLM_MisconceptionAware,D1,R2,0,0,0,3
+I26,3,GDP Inclusions,Apply,LLM_MisconceptionAware,D1,R3,0,1,0,3
+I26,3,GDP Inclusions,Apply,LLM_MisconceptionAware,D2,R1,0,1,1,4
+I26,3,GDP Inclusions,Apply,LLM_MisconceptionAware,D2,R2,0,1,0,4
+I26,3,GDP Inclusions,Apply,LLM_MisconceptionAware,D2,R3,0,0,0,4
+I26,3,GDP Inclusions,Apply,LLM_MisconceptionAware,D3,R1,1,0,0,4
+I26,3,GDP Inclusions,Apply,LLM_MisconceptionAware,D3,R2,1,0,0,4
+I26,3,GDP Inclusions,Apply,LLM_MisconceptionAware,D3,R3,1,0,0,4
+I27,3,Supply vs. Stock,Remember,Human,D1,R1,1,0,0,3
+I27,3,Supply vs. Stock,Remember,Human,D1,R2,1,0,0,3
+I27,3,Supply vs. Stock,Remember,Human,D1,R3,1,0,1,3
+I27,3,Supply vs. Stock,Remember,Human,D2,R1,0,1,0,3
+I27,3,Supply vs. Stock,Remember,Human,D2,R2,0,1,0,3
+I27,3,Supply vs. Stock,Remember,Human,D2,R3,0,1,0,3
+I27,3,Supply vs. Stock,Remember,Human,D3,R1,0,1,0,4
+I27,3,Supply vs. Stock,Remember,Human,D3,R2,0,1,0,4
+I27,3,Supply vs. Stock,Remember,Human,D3,R3,0,1,0,4
+I27,3,Supply vs. Stock,Remember,LLM_ZeroShot,D1,R1,1,1,0,2
+I27,3,Supply vs. Stock,Remember,LLM_ZeroShot,D1,R2,1,0,1,3
+I27,3,Supply vs. Stock,Remember,LLM_ZeroShot,D1,R3,1,0,1,2
+I27,3,Supply vs. Stock,Remember,LLM_ZeroShot,D2,R1,1,0,0,3
+I27,3,Supply vs. Stock,Remember,LLM_ZeroShot,D2,R2,1,0,0,3
+I27,3,Supply vs. Stock,Remember,LLM_ZeroShot,D2,R3,1,0,0,3
+I27,3,Supply vs. Stock,Remember,LLM_ZeroShot,D3,R1,0,0,0,3
+I27,3,Supply vs. Stock,Remember,LLM_ZeroShot,D3,R2,0,1,0,3
+I27,3,Supply vs. Stock,Remember,LLM_ZeroShot,D3,R3,0,0,0,3
+I27,3,Supply vs. Stock,Remember,LLM_MisconceptionAware,D1,R1,0,0,0,4
+I27,3,Supply vs. Stock,Remember,LLM_MisconceptionAware,D1,R2,0,0,1,3
+I27,3,Supply vs. Stock,Remember,LLM_MisconceptionAware,D1,R3,0,0,0,3
+I27,3,Supply vs. Stock,Remember,LLM_MisconceptionAware,D2,R1,0,1,0,4
+I27,3,Supply vs. Stock,Remember,LLM_MisconceptionAware,D2,R2,0,1,0,4
+I27,3,Supply vs. Stock,Remember,LLM_MisconceptionAware,D2,R3,0,1,0,3
+I27,3,Supply vs. Stock,Remember,LLM_MisconceptionAware,D3,R1,0,0,0,3
+I27,3,Supply vs. Stock,Remember,LLM_MisconceptionAware,D3,R2,1,1,0,3
+I27,3,Supply vs. Stock,Remember,LLM_MisconceptionAware,D3,R3,1,1,0,3
+I28,3,Nominal vs. Real Income,Apply,Human,D1,R1,0,0,0,3
+I28,3,Nominal vs. Real Income,Apply,Human,D1,R2,0,0,1,3
+I28,3,Nominal vs. Real Income,Apply,Human,D1,R3,0,0,0,3
+I28,3,Nominal vs. Real Income,Apply,Human,D2,R1,0,1,0,4
+I28,3,Nominal vs. Real Income,Apply,Human,D2,R2,0,1,0,4
+I28,3,Nominal vs. Real Income,Apply,Human,D2,R3,0,1,1,4
+I28,3,Nominal vs. Real Income,Apply,Human,D3,R1,0,1,0,3
+I28,3,Nominal vs. Real Income,Apply,Human,D3,R2,0,1,0,3
+I28,3,Nominal vs. Real Income,Apply,Human,D3,R3,0,1,0,3
+I28,3,Nominal vs. Real Income,Apply,LLM_ZeroShot,D1,R1,1,1,0,3
+I28,3,Nominal vs. Real Income,Apply,LLM_ZeroShot,D1,R2,1,1,0,4
+I28,3,Nominal vs. Real Income,Apply,LLM_ZeroShot,D1,R3,1,1,1,3
+I28,3,Nominal vs. Real Income,Apply,LLM_ZeroShot,D2,R1,0,1,1,3
+I28,3,Nominal vs. Real Income,Apply,LLM_ZeroShot,D2,R2,0,0,1,3
+I28,3,Nominal vs. Real Income,Apply,LLM_ZeroShot,D2,R3,0,0,1,3
+I28,3,Nominal vs. Real Income,Apply,LLM_ZeroShot,D3,R1,1,0,1,2
+I28,3,Nominal vs. Real Income,Apply,LLM_ZeroShot,D3,R2,0,0,1,2
+I28,3,Nominal vs. Real Income,Apply,LLM_ZeroShot,D3,R3,0,0,1,2
+I28,3,Nominal vs. Real Income,Apply,LLM_MisconceptionAware,D1,R1,0,1,0,3
+I28,3,Nominal vs. Real Income,Apply,LLM_MisconceptionAware,D1,R2,1,1,0,3
+I28,3,Nominal vs. Real Income,Apply,LLM_MisconceptionAware,D1,R3,0,1,0,3
+I28,3,Nominal vs. Real Income,Apply,LLM_MisconceptionAware,D2,R1,0,1,0,2
+I28,3,Nominal vs. Real Income,Apply,LLM_MisconceptionAware,D2,R2,0,1,1,2
+I28,3,Nominal vs. Real Income,Apply,LLM_MisconceptionAware,D2,R3,0,1,0,3
+I28,3,Nominal vs. Real Income,Apply,LLM_MisconceptionAware,D3,R1,1,1,0,4
+I28,3,Nominal vs. Real Income,Apply,LLM_MisconceptionAware,D3,R2,1,1,1,4
+I28,3,Nominal vs. Real Income,Apply,LLM_MisconceptionAware,D3,R3,1,1,0,4
+I29,3,Consumer Surplus,Understand,Human,D1,R1,0,0,0,4
+I29,3,Consumer Surplus,Understand,Human,D1,R2,0,0,0,4
+I29,3,Consumer Surplus,Understand,Human,D1,R3,0,0,0,4
+I29,3,Consumer Surplus,Understand,Human,D2,R1,0,1,0,4
+I29,3,Consumer Surplus,Understand,Human,D2,R2,0,1,0,4
+I29,3,Consumer Surplus,Understand,Human,D2,R3,0,1,0,4
+I29,3,Consumer Surplus,Understand,Human,D3,R1,1,0,0,4
+I29,3,Consumer Surplus,Understand,Human,D3,R2,1,0,0,4
+I29,3,Consumer Surplus,Understand,Human,D3,R3,1,0,0,4
+I29,3,Consumer Surplus,Understand,LLM_ZeroShot,D1,R1,1,0,0,2
+I29,3,Consumer Surplus,Understand,LLM_ZeroShot,D1,R2,1,0,0,2
+I29,3,Consumer Surplus,Understand,LLM_ZeroShot,D1,R3,1,1,0,2
+I29,3,Consumer Surplus,Understand,LLM_ZeroShot,D2,R1,0,1,0,2
+I29,3,Consumer Surplus,Understand,LLM_ZeroShot,D2,R2,0,1,0,2
+I29,3,Consumer Surplus,Understand,LLM_ZeroShot,D2,R3,0,1,0,3
+I29,3,Consumer Surplus,Understand,LLM_ZeroShot,D3,R1,0,0,0,2
+I29,3,Consumer Surplus,Understand,LLM_ZeroShot,D3,R2,0,0,0,2
+I29,3,Consumer Surplus,Understand,LLM_ZeroShot,D3,R3,0,0,0,2
+I29,3,Consumer Surplus,Understand,LLM_MisconceptionAware,D1,R1,0,0,0,3
+I29,3,Consumer Surplus,Understand,LLM_MisconceptionAware,D1,R2,0,0,0,3
+I29,3,Consumer Surplus,Understand,LLM_MisconceptionAware,D1,R3,1,0,0,3
+I29,3,Consumer Surplus,Understand,LLM_MisconceptionAware,D2,R1,0,0,0,3
+I29,3,Consumer Surplus,Understand,LLM_MisconceptionAware,D2,R2,1,0,0,4
+I29,3,Consumer Surplus,Understand,LLM_MisconceptionAware,D2,R3,1,0,0,3
+I29,3,Consumer Surplus,Understand,LLM_MisconceptionAware,D3,R1,1,1,0,3
+I29,3,Consumer Surplus,Understand,LLM_MisconceptionAware,D3,R2,1,1,0,3
+I29,3,Consumer Surplus,Understand,LLM_MisconceptionAware,D3,R3,1,1,0,3
+I30,3,Total Revenue & Price Change,Analyze,Human,D1,R1,0,1,0,2
+I30,3,Total Revenue & Price Change,Analyze,Human,D1,R2,0,0,0,2
+I30,3,Total Revenue & Price Change,Analyze,Human,D1,R3,1,1,1,2
+I30,3,Total Revenue & Price Change,Analyze,Human,D2,R1,1,1,0,4
+I30,3,Total Revenue & Price Change,Analyze,Human,D2,R2,0,1,0,4
+I30,3,Total Revenue & Price Change,Analyze,Human,D2,R3,1,1,0,4
+I30,3,Total Revenue & Price Change,Analyze,Human,D3,R1,1,1,0,4
+I30,3,Total Revenue & Price Change,Analyze,Human,D3,R2,0,1,0,4
+I30,3,Total Revenue & Price Change,Analyze,Human,D3,R3,0,1,1,4
+I30,3,Total Revenue & Price Change,Analyze,LLM_ZeroShot,D1,R1,0,1,0,2
+I30,3,Total Revenue & Price Change,Analyze,LLM_ZeroShot,D1,R2,0,1,0,2
+I30,3,Total Revenue & Price Change,Analyze,LLM_ZeroShot,D1,R3,0,1,1,2
+I30,3,Total Revenue & Price Change,Analyze,LLM_ZeroShot,D2,R1,0,0,0,1
+I30,3,Total Revenue & Price Change,Analyze,LLM_ZeroShot,D2,R2,1,0,0,1
+I30,3,Total Revenue & Price Change,Analyze,LLM_ZeroShot,D2,R3,0,0,0,1
+I30,3,Total Revenue & Price Change,Analyze,LLM_ZeroShot,D3,R1,1,0,0,4
+I30,3,Total Revenue & Price Change,Analyze,LLM_ZeroShot,D3,R2,1,0,0,4
+I30,3,Total Revenue & Price Change,Analyze,LLM_ZeroShot,D3,R3,1,0,0,4
+I30,3,Total Revenue & Price Change,Analyze,LLM_MisconceptionAware,D1,R1,1,0,0,4
+I30,3,Total Revenue & Price Change,Analyze,LLM_MisconceptionAware,D1,R2,1,1,0,4
+I30,3,Total Revenue & Price Change,Analyze,LLM_MisconceptionAware,D1,R3,1,1,0,4
+I30,3,Total Revenue & Price Change,Analyze,LLM_MisconceptionAware,D2,R1,0,1,0,4
+I30,3,Total Revenue & Price Change,Analyze,LLM_MisconceptionAware,D2,R2,0,1,0,4
+I30,3,Total Revenue & Price Change,Analyze,LLM_MisconceptionAware,D2,R3,1,1,0,4
+I30,3,Total Revenue & Price Change,Analyze,LLM_MisconceptionAware,D3,R1,0,0,0,4
+I30,3,Total Revenue & Price Change,Analyze,LLM_MisconceptionAware,D3,R2,0,0,0,3
+I30,3,Total Revenue & Price Change,Analyze,LLM_MisconceptionAware,D3,R3,0,0,0,3

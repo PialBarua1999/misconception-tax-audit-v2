@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.vscode/
+.DS_Store
+outputs/figures/*.png
+outputs/figures/*.pdf
+data/processed/*.csv
